@@ -1,0 +1,14 @@
+{
+  "name": "khelbaadi-batches",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Task 5: Batch Booking with a Fair Waiting List",
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node --test",
+    "concurrent": "node scripts/concurrent-joins.js"
+  },
+  "engines": {
+    "node": ">=22.5"
+  }
+}
